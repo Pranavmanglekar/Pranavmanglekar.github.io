@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pranav Portfolio</title>
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background-color: #121212;
+      color: white;
+    }
+    .light-theme {
+      background-color: #f4f4f4;
+      color: #121212;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 30px;
+    }
+    h1, h2 {
+      text-align: center;
+    }
+    h2 {
+      margin-top: 40px;
+      color: #00e0ff;
+    }
+    .light-theme h2 {
+      color: #0077cc;
+    }
+    .project {
+      margin-top: 30px;
+      border: 1px solid #00e0ff;
+      padding: 20px;
+      border-radius: 10px;
+      background-color: #1e1e1e;
+    }
+    .light-theme .project {
+      background-color: white;
+    }
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      list-style: none;
+      padding: 0;
+    }
+    .skills-list li {
+      background: #00e0ff;
+      color: black;
+      padding: 8px 15px;
+      border-radius: 20px;
+      font-weight: bold;
+    }
+    .theme-toggle {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      padding: 10px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      background: #00e0ff;
+    }
+  </style>
+</head>
+
+<body>
+
+<button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+
+<div class="container">
+
+<h1>Pranav Manglekar</h1>
+
+<section>
+<h2>About Me</h2>
+<p>
+I am a passionate .NET Developer and 2023 Computer Engineering graduate with a strong foundation in backend development and full-stack technologies. I have completed a Full-Stack .NET certification from Itpreneur, Pune, where I gained hands-on experience in building scalable web applications.
+</p>
+<p>
+Currently, I am working as a .NET Fresher at Adiasquare, where I am improving my skills in API development, database management, and real-world application building.
+</p>
+<p>
+I have also completed an internship at YBA Foundation in Machine Learning, where I worked on data analysis and ML concepts, enhancing my problem-solving and analytical thinking.
+</p>
+</section>
+
+<section>
+<h2>Education</h2>
+<ul>
+<li><strong>B.E. Computer Engineering</strong> – 2023 Graduate</li>
+<li><strong>12th</strong> – Sri Chaitanya Jr. Kalasala, Hyderabad – 85%</li>
+<li><strong>10th</strong> – Dinbai High School, Digras – 84%</li>
+<li><strong>Certification</strong> – Full Stack .NET (Itpreneur, Pune)</li>
+</ul>
+</section>
+
+<section>
+<h2>Experience</h2>
+<ul>
+<li><strong>.NET Developer (Fresher)</strong> – Adiasquare (Current)</li>
+<li><strong>Machine Learning Intern</strong> – YBA Foundation</li>
+</ul>
+</section>
+
+<section>
+<h2>Skills</h2>
+<ul class="skills-list">
+<li>C#</li>
+<li>.NET Core</li>
+<li>ASP.NET Web API</li>
+<li>SQL Server</li>
+<li>Entity Framework</li>
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+<li>Git</li>
+</ul>
+</section>
+
+<section>
+<h2>Projects</h2>
+
+<div class="project">
+<h3>Job Portal Web Application</h3>
+<p>
+Developed a full-stack Job Portal system using ASP.NET Core Web API and SQL Server. The platform allows job seekers to register, apply for jobs, and employers to post and manage job listings.
+</p>
+<ul>
+<li>Built RESTful APIs using ASP.NET Core</li>
+<li>Implemented authentication and role-based access</li>
+<li>Designed database using SQL Server</li>
+<li>Handled CRUD operations efficiently</li>
+<li>Integrated frontend with backend APIs</li>
+</ul>
+<p><strong>Technologies:</strong> ASP.NET Core, SQL Server, Entity Framework, HTML, CSS</p>
+</div>
+
+<div class="project">
+<h3>Employee Management System</h3>
+<p>
+Created a web-based employee management system to manage employee records, roles, and departments.
+</p>
+<ul>
+<li>Developed APIs for employee CRUD operations</li>
+<li>Used Entity Framework for database handling</li>
+<li>Implemented clean architecture</li>
+<li>Added validation and error handling</li>
+</ul>
+<p><strong>Technologies:</strong> C#, .NET Core, SQL Server</p>
+</div>
+
+<div class="project">
+<h3>Online Book Store API</h3>
+<p>
+Developed a backend system for an online bookstore with features like book listing, ordering, and user management.
+</p>
+<ul>
+<li>Created scalable REST APIs</li>
+<li>Implemented JWT authentication</li>
+<li>Designed relational database schema</li>
+<li>Optimized queries for performance</li>
+</ul>
+<p><strong>Technologies:</strong> ASP.NET Core Web API, SQL Server</p>
+</div>
+
+</section>
+
+<section>
+<h2>Contact</h2>
+<p>Email: your-email@gmail.com</p>
+<p>LinkedIn: your-linkedin-link</p>
+</section>
+
+</div>
+
+<script>
+function toggleTheme() {
+document.body.classList.toggle('light-theme');
+const btn = document.querySelector('.theme-toggle');
+btn.textContent = document.body.classList.contains('light-theme') ? '🌞' : '🌙';
+}
+</script>
+
+</body>
+</html>
